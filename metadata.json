@@ -1,0 +1,6 @@
+{
+  "name": "Alamgir Vs Khorshed",
+  "description": "An action-packed 2D arcade fighting game featuring custom fighters Alamgir and Khorshed fighting inside retro environments with special attacks, combo systems, and an AI opponent mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
